@@ -1,0 +1,22 @@
+# Conda configuration file for djBoard project
+channels:
+  - conda-forge
+  - defaults
+
+# Always show package lists when installing/updating
+always_yes: false
+
+# Use strict channel priority
+channel_priority: strict
+
+# Enable environment auto-activation
+auto_activate_base: false
+
+# Set pip interop for better pip integration
+pip_interop_enabled: true
+
+# Create packages directory in the environment
+create_default_packages:
+  - pip
+  - setuptools
+  - wheel

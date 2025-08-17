@@ -1,0 +1,16 @@
+name: djBoard
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - django=5.2.4
+  - pip
+  - sqlite
+  - pip:
+    - django-debug-toolbar
+    - python-decouple
+    - pillow
+    - django-crispy-forms
+    - crispy-bootstrap5
+prefix: /home/hejie/miniconda3/envs/djBoard
